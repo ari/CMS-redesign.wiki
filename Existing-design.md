@@ -1,50 +1,50 @@
 Attached are images of the existing design within the CMS.
 
-- Home page
+* Home page
 ![](images/Home\ Page.png)
 
 * Home page - editable areas
 ![](images/Home\ Page_Show\ editable\ areas.png)
 
-Home page - edit page
+* Home page - edit page
 ![](images/Home\ Page_edit\ Page.png)
 
-Page options
+* Page options
 ![](images/Page\ Options.png)
 
-Site settings - Contact entry 1
+* Site settings - Contact entry 1
 ![](images/Site\ Settings_Contact\ Entry1.png)
 
-Site settings - Contact entry 2
+* Site settings - Contact entry 2
 ![](images/Site\ Settings_Contact\ Entry2.png)
 
-Site settings - SkillsonCourse
+* Site settings - SkillsonCourse
 ![](images/Site\ Settings_skillsonCourse.png)
 
-Site settings - Website
+* Site settings - Website
 ![](images/Site\ Settings_Website.png)
 
-Site settings - Payment
+* Site settings - Payment
 ![](images/Site\ Settings_Payment.png)
 
-Site settings - Redirects
+* Site settings - Redirects
 ![](images/Site\ Settings_Redirects.png)
 
-Blocks
+* Blocks
 ![](images/Blocks.png)
 
-Blocks - edit block
+* Blocks - edit block
 ![](images/Blocks_edit\ Block.png)
 
-Pages
+* Pages
 ![](images/Pages.png)
 
-Menus
+* Menus
 ![](images/Menus.png)
 
-Themes
+* Themes
 ![](images/Themes.png)
 
-Themes - edit theme
+* Themes - edit theme
 ![](images/Themes_edit\ Theme.png)
 
