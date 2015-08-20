@@ -1,9 +1,9 @@
 Attached are images of the existing design within the CMS.
 
-Home page
+- Home page
 ![](images/Home\ Page.png)
 
-Home page - editable areas
+* Home page - editable areas
 ![](images/Home\ Page_Show\ editable\ areas.png)
 
 Home page - edit page
