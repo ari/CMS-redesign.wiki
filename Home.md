@@ -5,11 +5,11 @@ The onCourse CMS is now in its third iteration. After some years, we need to mov
 
 ## Simplify parts of the UI for beginner users
 
-Some parts of the UI aren't as intuitive as they could be. It isn't bad, but it would be nice to be able to:
+Some parts of the UI aren't as intuitive as they could be. What we have isn't bad, but it would be nice to be able to:
 
 * Edit blocks directly from the page, with clarity that you are editing that block wherever it is used
 * Edit-in-place rather than lightbox
-* Introduce rich text editor like CKeditor
+* Introduce rich text editor like [CKEditor](http://ckeditor.com/demo#inline)
 * The big sliding effect isn't terribly clear sometimes
 
 
@@ -21,7 +21,11 @@ In addition, the way we currently inject html into the page is a bit clumsy. Bet
 
 Removing Tapestry will also remove prototype.js and jquery-ui.js.
 
-## Better UI
+## Stronger API support
+
+So far we've wrapped webDAV around most of the CMS, but moving to a fully client-side templating engine would force us to write a comprehensive api for every feature in the CMS. This would then open up more tooling for customers to create automation around. Perhaps updating pages automatically in response to campaigns or tying the CMS into a blog tool.
+
+## Faster UI
 
 In addition to the simplifications above, we can use a modern client-side js templating engine to create a more dynamic and faster UI.
 
