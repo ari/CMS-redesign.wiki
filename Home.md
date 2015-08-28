@@ -23,16 +23,24 @@ Removing Tapestry will also remove prototype.js and jquery-ui.js.
 
 ## Stronger API support
 
-So far we've wrapped webDAV around most of the CMS, but moving to a fully client-side templating engine would force us to write a comprehensive api for every feature in the CMS. This would then open up more tooling for customers to create automation around. Perhaps updating pages automatically in response to campaigns or tying the CMS into a blog tool.
+So far we've wrapped webDAV around most of the CMS, but moving to a fully client-side templating engine would force us to write a comprehensive REST api for every feature in the CMS. This would then open up more tooling for customers to create automation around. Perhaps updating pages automatically in response to campaigns or tying the CMS into a blog tool.
 
 ## Faster UI
 
-In addition to the simplifications above, we can use a modern client-side js templating engine to create a more dynamic and faster UI.
+A modern client-side js templating engine to create a more dynamic and faster UI.
 
+## Predefined blocks
 
-## New features
+Ability for us to predefine some blocks like Mailchimp subscription and let users drop them in. This could also be implemented as a 'snippet' text insert tool as part of our ckeditor-style implementation.
+
+## Image upload
+
+Would need to integrate with our repository.
+
+## New minor features
 
 * Assign different templates to different built-in pages (/courses, /sites, etc)
+* SEO page options (keywords, description, canonical links)
 
 
 # Technical choices
@@ -45,49 +53,3 @@ Right now we are considering Angular2 and React. Other client-side libraries are
 ## Server
 
 Server-side we'll be keeping most of our stack to serve RESTful GET/POST. CXF has a REST library which may be useful.
-
-
-
-# Other nice CMS engines
-
-Some nice features after exploring the Wix website editor...
-
-    nice introductory/orientation video for first time users of Wix website editor.
-    briefly shows you where everything is and what you can do to start editing.
-
-    you are in "editor" mode with a button in the top toolbar to "preview" the page.
-    all other main buttons also located in the top toolbar (static), "save" "publish", nice UI.
-
-    Multiple pop-up windows are really helpful where you click on a block or section on a page to edit, without having to go to a "settings" page, then click a particular page or block to edit.
-
-    Other small useful items such as undo/redo buttons, buttons to switch between desktop and mobile view of the website you are editing.
-
-    5 small icons that are static on every page along the left side that can expand with more options and tools: pages, design, add, apps, settings.
-
-PAGES
-
-    click and drag order of pages
-    name and URL of page
-    privacy
-    SEO settings
-    duplicate page
-    page transitions
-
-DESIGN
-
-    pick a background template or upload your own
-    pick a colour theme template or customise
-    pick a font theme or customise
-
-ADD
-
-    text, images, choose from already uploaded images, music or videos, shapes/lines, buttons, social media apps
-
-APPS
-
-    Implement 3rd party apps such as a Mailchimp subscriber block
-
-SETTINGS
-
-    more tools and options to edit your website address, SEO, social media settings, Google Analytics
-
