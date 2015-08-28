@@ -5,7 +5,7 @@ The onCourse CMS is now in its third iteration. After some years, we need to mov
 
 ## Simplify parts of the UI for beginner users
 
-Some parts of the UI aren't as intuitive as they could be. What we have isn't bad, but it would be nice to be able to:
+Some parts of the [existing UI](Existing-design) aren't as intuitive as they could be. What we have isn't bad, but it would be nice to be able to:
 
 * Edit blocks directly from the page, with clarity that you are editing that block wherever it is used
 * Edit-in-place rather than lightbox
