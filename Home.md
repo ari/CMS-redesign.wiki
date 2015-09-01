@@ -5,12 +5,12 @@ The onCourse CMS is now in its third iteration. After some years, we need to mov
 
 ## Simplify parts of the UI for beginner users
 
-Some parts of the [existing UI](Existing-design) aren't as intuitive as they could be. What we have isn't bad, but it would be nice to be able to:
+Some parts of the [existing UI](Existing-design) aren't as intuitive as they could be. What we have isn't bad, but our major problems are:
 
-* Edit blocks directly from the page, with clarity that you are editing that block wherever it is used
-* Edit-in-place rather than lightbox
-* Introduce rich text editor like [CKEditor](http://ckeditor.com/demo#inline)
-* The big sliding effect isn't terribly clear sometimes
+* speed: because we have to switch off all caching, the whole UI feels slow. Client-side generated CMS templates will help because we can split the web app (displaying content) from the CMS app (displaying the UI for editing content).
+* maintenance: we have to deploy and maintain the web and cms apps together right now
+* usability: our use of lightbox is confusing users, and in general we are being compared to Joomla/Wordpress/Drupal and we aren't as friendly for people with no web skills
+* expansion: we want to make it easier to add new features
 
 
 ## Technical improvements
@@ -41,13 +41,17 @@ Would need to integrate with our repository.
 
 * Assign different templates to different built-in pages (/courses, /sites, etc)
 * SEO page options (keywords, description, canonical links)
+* Edit blocks directly from the page, with clarity that you are editing that block wherever it is used
+* Edit-in-place rather than lightbox
+* Introduce rich text editor like [CKEditor](http://ckeditor.com/demo#inline)
+* The big sliding effect isn't terribly clear sometimes
 
 
 # Technical choices
 
 ## Client
 
-Right now we are considering Angular2 and React. Other client-side libraries are possible, but we've excluded ExtJS for licensing and support reasons. The two main choices have huge following and will likely survive for a while.
+Right now we are considering Angular2, Ember and React. Other client-side libraries are possible, but we've excluded ExtJS for licensing and support reasons. The main choices have huge following and will likely survive for a while.
 
 
 ## Server
